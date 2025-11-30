@@ -1,0 +1,15 @@
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\bin\Debug\net8.0\StudentJsonTxt.exe
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\bin\Debug\net8.0\StudentJsonTxt.deps.json
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\bin\Debug\net8.0\StudentJsonTxt.runtimeconfig.json
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\bin\Debug\net8.0\StudentJsonTxt.dll
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\bin\Debug\net8.0\StudentJsonTxt.pdb
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\obj\Debug\net8.0\StudentJsonTxt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\obj\Debug\net8.0\StudentJsonTxt.AssemblyInfoInputs.cache
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\obj\Debug\net8.0\StudentJsonTxt.AssemblyInfo.cs
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\obj\Debug\net8.0\StudentJsonTxt.csproj.CoreCompileInputs.cache
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\obj\Debug\net8.0\StudentJsonTxt.sourcelink.json
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\obj\Debug\net8.0\StudentJsonTxt.dll
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\obj\Debug\net8.0\refint\StudentJsonTxt.dll
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\obj\Debug\net8.0\StudentJsonTxt.pdb
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\obj\Debug\net8.0\StudentJsonTxt.genruntimeconfig.cache
+C:\Users\ca3ro\Downloads\ghfgf\RS2025\Code\06-Refactoring\StudentJsonTxt\obj\Debug\net8.0\ref\StudentJsonTxt.dll

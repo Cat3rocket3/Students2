@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "StudentJsonTxt/1.0.0": {
+        "runtime": {
+          "StudentJsonTxt.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "StudentJsonTxt/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
